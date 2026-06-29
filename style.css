@@ -1,0 +1,894 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+}
+
+nav {
+    background-color: rgb(0, 0, 0);
+    padding: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    /*horizontal*/
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;      /* ← se ancla en la parte superior mientras desplazas y se queda inmovil cuando no te desplazas, sticky significa pegado*/
+    top: 0;                /* se ancla pegado al tope porque es 0 y si es 10px se le da un espacio desde arriba*/
+    z-index: 1000;      /*se pone por encima de todo y el 1000 asegura que siempre este encima del nav*/
+}
+
+.logo1 {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    /*vertical*/
+}
+
+.aura {
+    color: white;
+    letter-spacing: 0.1rem;
+    /*darle un espacio a las letras por dentro*/
+    font-size: 2rem;
+    font-weight: bold; /*ponerle en negrita*/
+}
+
+.atelier {
+    color: rgb(219, 170, 92);
+    font-size: 0.8rem;
+    letter-spacing: 0.4rem;
+    /*darle un espacio a las letras por dentro*/
+    text-align: center;
+}
+
+.encabezados {
+    display: flex;
+    gap: 1.9rem;
+    align-items: center;
+    /*lo centra horizontalmente solo en los flex*/
+    letter-spacing: 0.1rem;
+}
+
+a {
+    padding: 10px 12px 10px 12px;
+    border-radius: 20px;
+    background-color: rgb(190, 160, 8);
+    margin-right: 80px;
+    text-decoration: none;
+    /*el texto sin su linea*/
+    color: rgb(23, 23, 23);
+    font-size: 0.8rem;
+    font-weight: bold;
+
+}
+
+a:hover {
+    font-size: 1rem;
+    background-color: rgb(253, 215, 26);
+}
+
+.fondo-1 {
+    background-image: url(https://images.pexels.com/photos/6234695/pexels-photo-6234695.png);
+    background-size: cover;  /* hace que la imagen cubra todo el contenedor*/
+    background-position: center;
+    width: 100%;
+    height: 800px;
+    display: flex;
+    justify-content: flex-start;
+}
+
+.contenido-pagina1 {
+    padding-top: 60px;
+    padding-left: 30px;
+}
+
+.texto-1 {
+    color: rgb(145, 147, 149);
+    font-size: 1rem;
+    letter-spacing: 0.1rem;
+}
+
+.titulo-parte1 {
+    color: rgb(226, 211, 44);
+    font-size: 3rem;
+    animation: brillo 3s infinite alternate ease-in-out; /*nombre de la animacion brillo y le estoy diciendo q sea infinito y ease in out es lenta al inicio y rapido en el medio*/
+}
+
+@keyframes brillo {
+    0% {
+        color: rgb(113, 77, 5);
+    }
+
+    50% {
+        color: rgb(194, 194, 194);
+    }
+
+    100% {
+        color: rgb(229, 181, 61);
+    }
+}
+
+
+.titulo-parte2 {
+    color: aliceblue;
+    font-size: 3rem;
+    animation: brillo 3s infinite alternate ease-in-out;
+}
+
+@keyframes brillo {
+    0% {
+        color: rgb(221, 77, 77);
+    }
+
+    50% {
+        color: rgb(33, 178, 227);
+    }
+
+    100% {
+        color: rgb(162, 61, 229);
+    }
+}
+
+.texto-2 {
+    color: rgb(167, 168, 169);
+    font-size: 1rem;
+    margin-top: 20px;
+}
+
+.boton-1 {
+    padding: 20px;
+    background-color: rgb(184, 160, 38);
+    margin-top: 8rem;
+    color: black;
+    margin-top: 30px;
+    cursor: pointer;
+    /*al estar el cursor del mouse te aparecera una manito*/
+    font-weight: bold;
+    /*en negrita*/
+    letter-spacing: 0.1rem;
+}
+
+.boton-1:hover {
+
+    transform: translateY(-8px);  /*el boton se mueve hacia arriba al ser menos y si es mas hacia abajo*/
+    background-color: rgb(231, 185, 58);
+}
+
+/* seccion 2 */
+
+.contenedor-2 {
+    padding-top: 40px;
+    text-align: center;
+}
+
+.titulo-1- {
+    align-items: flex-start;
+    color: rgb(243, 229, 33);
+    letter-spacing: 0.3rem;
+}
+
+.titulo-2- {
+    color: aliceblue;
+    padding-top: 20px;
+    letter-spacing: 0.1rem;
+}
+
+.card-orden {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.card-1,
+.card-2,
+.card-3 {
+    width: 300px;
+    height: 300px;
+    background-size: cover;
+}
+
+.card-1 {
+    background-image: url(https://images.pexels.com/photos/25381178/pexels-photo-25381178.jpeg);
+}
+
+.card-2 {
+    background-image: url(https://i.pinimg.com/originals/c9/ce/a6/c9cea6b434b39ccf6dcb85f5e4ca3edf.jpg);
+}
+
+.card-3 {
+    background-image: url(https://tse2.mm.bing.net/th/id/OIP.9fsSNFZLBcM6xEbODGTaagHaHa?rs=1&pid=ImgDetMain&o=7&rm=3);
+}
+
+.info-card {
+    padding-left: 15px;
+    text-align: left;
+}
+
+.info-card h3 {
+    color: white;
+    margin-top: 240px;
+    font-size: 1.2rem;
+}
+
+.info-card p {
+    color: aliceblue;
+    padding-top: 5px;
+    letter-spacing: 0.2rem;
+    font-size: 0.8rem;
+}
+
+/* sección 3*/
+
+.parrafo-s3 {
+    margin-top: 60px;
+    color: rgb(197, 174, 3);
+    text-align: center;
+    font-size: 1rem;
+    letter-spacing: 0.2rem;
+}
+
+.titulo-piezas {
+    margin-top: 10px;
+    color: aliceblue;
+    text-align: center;
+    font-size: 2rem;
+    letter-spacing: 0.1rem;
+    margin-bottom: 25px;
+}
+
+.contenedor-boton-s3 {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.contenedor-boton-s3 button {
+    padding: 6px 10px 6px 10px;
+    background-color: black;
+    color: rgb(101, 101, 101);
+    font-weight: bold;
+    letter-spacing: 0.1rem;
+    border: 1.4px solid rgb(101, 101, 101);
+    ;
+    border-radius: 15px;
+    font-size: 0.7rem;
+    transition: transform 1s ease;
+    cursor: pointer;
+    margin-bottom: 30px;
+}
+
+.contenedor-boton-s3 button:hover {
+    color: rgb(197, 174, 3);
+    transform: translateY(-3px);
+    border-color: rgb(197, 174, 3);
+}
+
+.contenedor-img-s3 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: auto;
+    gap: 10px;
+    margin: 0 auto;
+    max-width: 1200px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(32, 32, 32);
+}
+
+.img1,
+.img2,
+.img3,
+.img4 {
+    width: 100%;
+    height: 300px;
+}
+
+.img1-texto1 {
+    color: rgb(197, 174, 3);
+    font-size: 0.8rem;
+    letter-spacing: 0.1rem;
+}
+
+.img1-precio {
+    color: rgb(232, 226, 180);
+    font-weight: bold;
+    font-size: 1.4rem;
+    margin-left: 15px;
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.img1-nombre {
+    margin-left: 3px;
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    font-size: 1.5rem;
+    margin-top: 10px;
+    font-weight: 600;
+    line-height: 1.3;
+    /*ponerle una altura a la linea del nombre*/
+}
+
+.lineado {
+    margin-top: 10px;
+    margin-left: 3px;
+    border: none;
+    padding-top: 1px;
+    background-color: rgb(59, 59, 54);
+}
+
+.descripcion-img1 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 10px;
+    padding-left: 3px;
+}
+
+.descripcion-img1 span {
+    margin-top: 10px;
+    color: rgb(106, 112, 117);
+    background-color: rgb(47, 48, 48);
+    padding: 5px 10px 5px 10px;
+    font-size: 0.7rem;
+    width: 60px;
+    text-align: center;
+
+}
+
+.img1-boton {
+    margin-top: 20px;
+    background-color: rgb(197, 174, 3);
+    padding: 10px 5px 10px 5px;
+    font-weight: bold;
+    color: black;
+    letter-spacing: 0.1rem;
+    cursor: pointer;
+    text-align: center;
+    margin-left: 40px;
+    transition: transform 0.5s ease;  /* hace que al darle el boton sea una transicion suave(ease)*/
+    font-size: 0.8rem;
+    margin-right: 50px;
+}
+
+.img1-boton:hover {
+    background-color: rgb(231, 183, 63);
+    transform: translateY(-5px);
+}
+
+
+/*seccion 4*/
+
+.seccion4 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.texto-img {
+    background-image: url(https://images.pexels.com/photos/34165793/pexels-photo-34165793.jpeg);
+    background-size: cover;
+    background-position: center;
+    height: 500px;
+    width: 100%;
+    margin-top: 80px;
+    margin-left: 40px;
+}
+
+.texo-izquierda {
+    color: rgb(249, 205, 72);
+    padding: 10px;
+    background-color: rgb(0, 0, 0);
+    border: 3px solid rgb(212, 207, 50);
+    font-size: 1rem;
+    margin-top: 400px;
+    display: flex;
+    justify-content: end;
+    margin-left: 500px;
+    margin-right: 20px;
+    animation: movimiento 3s infinite alternate ease-in-out;
+
+}
+
+@keyframes movimiento {
+    0% {
+        transform: translateY(0px);
+    }
+
+    100% {
+        transform: translateY(20px);
+    }
+}
+
+.texto-derecha {
+    color: aliceblue;
+    margin-top: 120px;
+    padding-left: 50px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.texto-s4 {
+    color: rgb(203, 154, 7);
+    font-size: 1rem;
+    letter-spacing: 0.2rem;
+    padding-bottom: 10px;
+
+}
+
+.titulo-derecha {
+    color: aliceblue;
+    padding-bottom: 25px;
+    font-size: 2rem;
+    line-height: 2.2rem;
+}
+
+.parrafo-descripcion {
+    font-size: 1.2rem;
+    color: rgb(128, 132, 134);
+    padding-bottom: 25px;
+    line-height: 1.5rem;
+}
+
+.cita-texto {
+    border-left: 5px solid rgb(197, 174, 3);
+    /* linea a la izquierda */
+    padding-left: 15px;
+    line-height: 2rem;
+    color: rgb(177, 141, 21);
+    font-size: 1.2rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+
+/*footer*/
+
+
+.foot-estructura {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(51, 56, 56);
+    padding-top: 15px;
+    padding-bottom: 15px;
+    margin-top: 35px;
+}
+
+
+.aura-foot {
+    margin-top: 30px;
+    color: aliceblue;
+    font-size: 1.2rem;
+    margin-left: 40px;
+    letter-spacing: 0.3rem;
+    font-size: 1.5rem;
+    line-height: 1.5rem;
+    margin-left: 40px;
+
+}
+
+.atelier-foot {
+    color: rgb(224, 188, 135);
+    margin-left: 40px;
+    letter-spacing: 0.4rem;
+    font-size: 0.8rem;
+    line-height: 1.3rem;
+    margin-left: 40px;
+    margin-bottom: 10px;
+}
+
+.text1-colum1 {
+    color: rgb(114, 120, 125);
+    font-size: 1.1rem;
+    line-height: 1.8rem;
+    padding-left: 40px;
+}
+
+.text2-colum1 {
+    color: rgb(114, 120, 125);
+    font-size: 1.1rem;
+    line-height: 1.8rem;
+    padding-left: 40px;
+}
+
+.titulo-colum2 {
+    margin-top: 30px;
+    color: aliceblue;
+    margin-left: 40px;
+    letter-spacing: 0.3rem;
+    font-size: 1.3rem;
+    line-height: 1.5rem;
+    margin-left: 40px;
+}
+
+.text1-colum2,
+.text1-colum3 {
+    color: rgb(114, 120, 125);
+    font-size: 1.1rem;
+    line-height: 1rem;
+    padding-top: 20px;
+    margin-left: 40px;
+}
+
+.titulo-colum3 {
+    margin-top: 30px;
+    color: aliceblue;
+    margin-left: 40px;
+    letter-spacing: 0.3rem;
+    font-size: 1.3rem;
+    line-height: 1.5rem;
+    margin-left: 40px;
+}
+
+.texto1-colum3 {
+    color: rgb(114, 120, 125);
+    font-size: 1.1rem;
+    line-height: 2rem;
+    padding-top: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.contacto-colum3 {
+    color: rgb(114, 120, 125);
+    font-size: 1.1rem;
+    line-height: 1rem;
+    padding-top: 20px;
+    margin-left: 40px;
+    margin-right: 40px;
+}
+
+.linea-movimiento-aura {
+    background-color: rgb(248, 200, 44);
+    width: 40px;
+    margin-left: 40px;
+    height: 2px;
+    border: none;
+    margin-top: 10px;
+    margin-bottom: 5px;
+    animation: derecho1 3s infinite alternate ease-in-out;
+}
+
+.linea-movimiento-colum2 {
+    background-color: rgb(248, 200, 44);
+    width: 40px;
+    margin-left: 40px;
+    height: 2px;
+    border: none;
+    margin-top: 10px;
+    animation: derecho2 3s infinite alternate ease-in-out;
+}
+
+.linea-movimiento-colum3 {
+    background-color: rgb(248, 200, 44);
+    width: 40px;
+    margin-left: 40px;
+    height: 2px;
+    border: none;
+    margin-top: 10px;
+    animation: derecho3 3s infinite alternate ease-in-out;
+}
+
+@keyframes derecho1 {
+    0% {
+        transform: translateX(0px);
+    }
+
+    100% {
+        transform: translateX(50px);
+    }
+}
+
+@keyframes derecho2 {
+    0% {
+        transform: translateX(0px);
+    }
+
+    100% {
+        transform: translateX(80px);
+    }
+}
+
+@keyframes derecho3 {
+    0% {
+        transform: translateX(0px);
+    }
+
+    100% {
+        transform: translateX(80px);
+    }
+}
+
+/*optimizado para celular */
+
+@media (max-width: 768px) {
+    * {
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background-color: black;
+        width: 100%;
+    }
+
+
+    nav {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px;
+        width: 100%;
+    }
+
+    .logo1 {
+        padding: 5px;
+    }
+
+    .aura {
+        font-size: 1.3rem;
+        font-weight: bold;
+    }
+
+    .atelier {
+        font-size: 0.8rem;
+        letter-spacing: 0.2rem;
+    }
+
+    .encabezados {
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+    }
+
+    a {
+        text-align: center;
+        width: 100%;
+        margin-right: 0;
+        padding: 8px 10px 8px 10px;
+        font-size: 0.8rem;
+        border-radius: 15px;
+    }
+
+    /*fondo*/
+    .fondo-1 {
+        height: 420px;
+        width: 100%;
+    }
+
+    .contenido-pagina1 {
+        padding-top: 30px;
+        padding-left: 15px;
+    }
+
+    .titulo-parte1,
+    .titulo-parte2 {
+        font-size: 1.6rem;
+        line-height: 1.2;
+    }
+
+    .texto-1 {
+        font-size: 0.85rem;
+    }
+
+    .texto-2 {
+        font-size: 0.85rem;
+    }
+
+    .boton-1 {
+        padding: 12px 20px;
+        font-size: 0.75rem;
+        margin-top: 20px;
+    }
+
+    /* SECCIÓN 2 - COLECCIONES */
+    .contenedor-2 {
+        padding: 20px 15px;
+    }
+
+    .titulo-1- {
+        font-size: 0.9rem;
+    }
+
+    .titulo-2- {
+        font-size: 1.4rem;
+        margin-bottom: 20px;
+    }
+
+    .card-orden {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        width: 100%;
+        max-width: 100%;
+        padding: 0;
+    }
+
+    .card-1,
+    .card-2,
+    .card-3 {
+        width: 100%;
+        height: 220px;
+    }
+
+    .info-card h3 {
+        margin-top: 160px;
+        font-size: 1.1rem;
+    }
+
+    .info-card p {
+        font-size: 0.75rem;
+    }
+
+    /* SECCIÓN 3*/
+
+    .parrafo-s3 {
+        margin-top: 30px;
+        font-size: 0.9rem;
+    }
+
+    .titulo-piezas {
+        font-size: 1.5rem;
+        margin-bottom: 20px;
+    }
+
+    .contenedor-boton-s3 {
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 20px;
+    }
+
+    .contenedor-boton-s3 button {
+        padding: 6px 10px;
+        font-size: 0.65rem;
+    }
+
+    .contenedor-img-s3 {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+        width: 100%;
+        max-width: 100%;
+        padding: 15px;
+    }
+
+    .card {
+        background-color: rgb(32, 32, 32);
+    }
+
+    .img1,.img2,.img3,.img4 {
+        width: 100%;
+        height: 180px;
+    }
+
+    .img1-texto1 {
+        font-size: 0.7rem;
+        padding: 8px;
+    }
+
+    .img1-precio {
+        font-size: 0.95rem;
+        margin-left: 8px;
+    }
+
+    .img1-nombre {
+        font-size: 1.1rem;
+        margin-left: 8px;
+        padding: 8px 0;
+    }
+
+
+    .descripcion-img1 {
+        padding: 8px;
+       gap: 5px;
+        flex-wrap: wrap;
+    }
+
+
+    .descripcion-img1 span {
+        font-size: 0.6rem;
+        width: 45px;
+        padding: 4px 5px;
+    }
+
+    .img1-boton {
+        margin: 8px;
+        padding: 8px 4px;
+        font-size: 0.65rem;
+
+    }
+
+    /* SECCIÓN 4 */
+    .seccion4 {
+        grid-template-columns: 1fr;
+    }
+
+    .texto-img {
+        height: 320px;
+        width: 100%;
+        margin: 0;
+    }
+
+    .texo-izquierda {
+        margin-top: 240px;
+        margin-left: 100px;
+        margin-right: 10px;
+        font-size: 0.8rem;
+        padding: 8px;
+    }
+
+    .texo-izquierda span {
+        font-size: 0.6rem;
+    }
+
+    .texto-derecha {
+        margin-top: 20px;
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+
+    .texto-s4 {
+        font-size: 0.8rem;
+    }
+
+    .titulo-derecha {
+        font-size: 1.4rem;
+        margin-bottom: 15px;
+    }
+
+    .parrafo-descripcion {
+        font-size: 0.95rem;
+        line-height: 1.6;
+    }
+
+    .cita-texto {
+        font-size: 0.9rem;
+        line-height: 1.6;
+        padding-left: 12px;
+    }
+
+    /* footer*/
+    .foot-estructura {
+        flex-direction: column;
+        gap: 25px;
+        padding: 20px 15px;
+        align-items: flex-start;
+        width: 100%;
+    }
+
+    .aura-foot {
+        font-size: 1.2rem;
+    }
+
+    .atelier-foot {
+        font-size: 0.7rem;
+    }
+
+    .titulo-colum2,
+    .titulo-colum3 {
+        font-size: 1.1rem;
+    }
+
+    .text1-colum1,
+    .text2-colum1,
+    .text1-colum2,
+    .text1-colum3,
+    .texto1-colum3,
+    .contacto-colum3 {
+        font-size: 0.9rem;
+        line-height: 1.6;
+    }
+
+    .linea-movimiento-aura,.linea-movimiento-colum2 {
+        width: 30px;
+        height: 2px;
+    }
+}
